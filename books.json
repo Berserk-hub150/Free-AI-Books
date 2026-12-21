@@ -1,0 +1,79 @@
+{
+  "title": "Free AI Books",
+  "intro": "Choose a book by the model you want to understand or build.",
+  "route": "For language models, start with the language modeling chapters in Speech and Language Processing, then implement attention in Dive into Deep Learning.",
+  "section": "Models",
+  "color": "#353780",
+  "books": [
+    {
+      "topic": "Foundations",
+      "title": "Mathematics for Machine Learning",
+      "source": "Deisenroth, Faisal & Ong",
+      "url": "https://mml-book.github.io/",
+      "note": "Connect matrix decompositions to dimensionality reduction."
+    },
+    {
+      "topic": "Foundations",
+      "title": "An Introduction to Statistical Learning",
+      "source": "James et al.",
+      "url": "https://www.statlearning.com/",
+      "note": "Build a baseline and measure its test error in R or Python."
+    },
+    {
+      "topic": "Foundations",
+      "title": "Interpretable Machine Learning",
+      "source": "Christoph Molnar",
+      "url": "https://christophm.github.io/interpretable-ml-book/",
+      "note": "Compare feature importance with explanations of individual predictions."
+    },
+    {
+      "topic": "Neural networks",
+      "title": "Dive into Deep Learning",
+      "source": "Zhang et al.",
+      "url": "https://d2l.ai/",
+      "note": "Run the attention examples and inspect tensor shapes."
+    },
+    {
+      "topic": "Neural networks",
+      "title": "Understanding Deep Learning",
+      "source": "Simon Prince",
+      "url": "https://udlbook.github.io/udlbook/",
+      "note": "Trace a signal through a residual connection using diagrams."
+    },
+    {
+      "topic": "Neural networks",
+      "title": "Deep Learning",
+      "source": "Goodfellow, Bengio & Courville",
+      "url": "https://www.deeplearningbook.org/",
+      "note": "Study the optimization problems that arise in training deep networks."
+    },
+    {
+      "topic": "Language",
+      "title": "Speech and Language Processing",
+      "source": "Jurafsky & Martin",
+      "url": "https://web.stanford.edu/~jurafsky/slp3/",
+      "note": "Follow the online draft from tokenization to large language models."
+    },
+    {
+      "topic": "Language",
+      "title": "Natural Language Processing with Python",
+      "source": "Bird, Klein & Loper",
+      "url": "https://www.nltk.org/book/",
+      "note": "Explore concordances and build a classifier from a corpus."
+    },
+    {
+      "topic": "Agents",
+      "title": "Artificial Intelligence: Foundations of Computational Agents",
+      "source": "Poole & Mackworth",
+      "url": "https://artint.info/",
+      "note": "Model how an agent plans under uncertainty."
+    },
+    {
+      "topic": "Agents",
+      "title": "Mastering Reinforcement Learning",
+      "source": "Gibberblot project",
+      "url": "https://gibberblot.github.io/rl-notes/",
+      "note": "Compare value iteration and Q-learning on small decision problems."
+    }
+  ]
+}
